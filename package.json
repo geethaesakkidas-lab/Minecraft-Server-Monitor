@@ -1,0 +1,13 @@
+
+{
+  "name": "minecraft-server-monitor",
+  "version": "1.0.0",
+  "description": "Minecraft server availability monitor",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "minecraft-server-util": "^5.4.4"
+  }
+}
