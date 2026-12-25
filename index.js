@@ -4,7 +4,7 @@ const util = require('minecraft-server-util');
 const HOST = process.env.MC_HOST ||
   'gamer1123.play.hosting';
 
-const PORT = Number(process.env.MC_PORT || 25623);
+const PORT = Number(process.env.MC_PORT || 25957);
 
 const INTERVAL = 60000;
 
